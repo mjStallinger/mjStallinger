@@ -1,4 +1,18 @@
-## Hi there 👋
+### Michael J. Stallinger
+
+Senior software developer. Turns small inconveniences into projects.
+Occasionally into companies.
+
+**Running**
+
+- **Aureka Systems** — cloud computing and administration.
+  Our first product is [Photon](https://github.com/aurekasystems/photon),
+  an Immich instance that grew a landing page and a business plan.
+- **Committed Sins** — Obsidian plugins. Every sin is an unlinked mention.
+
+**Elsewhere**
+
+[Blog](…) · [LinkedIn](https://www.linkedin.com/in/mjstallinger/)
 
 <!--
 **mjStallinger/mjStallinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
