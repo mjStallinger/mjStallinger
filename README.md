@@ -12,7 +12,7 @@ Occasionally into companies.
 
 **Elsewhere**
 
-[Blog](…) · [LinkedIn](https://www.linkedin.com/in/mjstallinger/)
+[Website](https://committedsins.dev) · [LinkedIn](https://www.linkedin.com/in/mjstallinger/)
 
 <!--
 **mjStallinger/mjStallinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
