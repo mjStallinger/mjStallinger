@@ -6,7 +6,7 @@ Occasionally into companies.
 **Running**
 
 - **Aureka Systems** — cloud computing and administration.
-  Our first product is [Photon](https://github.com/aurekasystems/photon),
+  Our first product is [Photon](https://github.com/aureka-systems/photon),
   an Immich instance that grew a landing page and a business plan.
 - **Committed Sins** — Obsidian plugins. Every sin is an unlinked mention.
 
